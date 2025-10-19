@@ -21,4 +21,5 @@ Classify mushrooms as **edible** or **poisonous** using machine learning. This p
 
 ## Key Insights
 - Ensemble methods (Random Forest, Gradient Boosting) achieved the **highest accuracy**.  
-- Rule-based and Decision Tree models offered **high interpretability**, highlighting important features such as **odor** and **cap color**.  
+- Rule-based and Decision Tree models offered **high interpretability**.
+- Key features such as **stem-color**, **cap-surface**, and **ring-type** were identified as highly influential in determining edibility
